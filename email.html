@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recordatorio de Inscripción | Choco Devs</title>
+    <style>
+        /* Estilos generales */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+        td {
+            padding: 0;
+        }
+        /* Contenedor principal */
+        .container {
+            max-width: 600px;
+            margin: 20px auto;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        /* Encabezado/Banner superior */
+        .header {
+            background-color: #E52753; /* Color primario */
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+            border-top-left-radius: 8px;
+            border-top-right-radius: 8px;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 24px;
+            line-height: 1.2;
+        }
+        /* Estilo específico del Banner como Fondo */
+        .banner-bg {
+            /* URL del banner */
+            background-image: url('https://raw.githubusercontent.com/csl-club/chocodev-assets/refs/heads/main/artwork.png'); 
+            background-repeat: no-repeat;
+            background-position: center center; /* Centrar la imagen de fondo */
+            background-size: cover; /* Simula object-fit: cover */
+            height: 200px; /* Altura deseada */
+        }
+        /* Contenido del cuerpo */
+        .content {
+            padding: 20px 30px;
+            color: #333333;
+            line-height: 1.6;
+        }
+        /* Lista de detalles */
+        .detail-list {
+            margin: 20px 0;
+            padding: 0;
+            list-style: none;
+        }
+        .detail-list li {
+            margin-bottom: 10px;
+            padding-left: 0;
+        }
+        .detail-list strong {
+            color: #E52753; /* Usando el color primario para destacar la etiqueta */
+        }
+        /* Énfasis del evento (para el nombre 'Choco Devs') */
+        .event-name {
+            color: #E52753; /* Color primario */
+            font-weight: bold;
+        }
+        /* Pie de página */
+        .footer {
+            background-color: #FFDD41; /* Color de acento */
+            padding: 15px 30px;
+            text-align: center;
+            font-size: 12px;
+            color: #333333;
+            border-bottom-left-radius: 8px;
+            border-bottom-right-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+        <tr>
+            <td align="center" style="padding: 20px 0;">
+                <table role="presentation" cellspacing="0" cellpadding="0" border="0" class="container">
+                    <tr>
+                        <td class="header">
+                            <h1>¡Recordatorio de Inscripción!</h1>
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td class="banner-bg" 
+                            background="https://raw.githubusercontent.com/csl-club/chocodev-assets/refs/heads/main/artwork.png" 
+                            bgcolor="#FFFFFF" 
+                            valign="top" 
+                            style="background-image: url('https://raw.githubusercontent.com/csl-club/chocodev-assets/refs/heads/main/artwork.png'); background-repeat: no-repeat; background-position: center center; background-size: cover; height: 100px; width: 600px;">
+                            
+                            <img src="https://raw.githubusercontent.com/csl-club/chocodev-assets/refs/heads/main/artwork.png" 
+                                 width="600" 
+                                 height="100"
+                                 alt="Choco Devs Banner" 
+                                 style="display: none !important; width: 0 !important; height: 0 !important; max-height: 0 !important; overflow: hidden !important;">
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td class="content">
+                            <p>¡Hola! Te queremos recordar sobre tu inscripción al evento de <span class="event-name">Choco Devs</span>. Aquí te damos un poco de información:</p>
+
+                            <ul class="detail-list">
+                                <li>
+                                    <strong>Lugar:</strong> Universidad de Ingeniería y Tecnología (UTEC) (Jirón Medrano Silva 165, Barranco)
+                                </li>
+                                <li>
+                                    <strong>Fecha y hora:</strong> 13 de diciembre de 10:00 AM a 8:00 PM.
+                                </li>
+                            </ul>
+
+                            <p style="margin-top: 30px;">Saludos,</p>
+
+                            <p>El Club de Software Libre<br>UTEC</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="footer">
+                            <p>Este es un mensaje de recordatorio de tu inscripción.</p>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
